@@ -1,0 +1,7 @@
+requests
+aiohttp
+protobuf
+psutil
+jwt
+cfonts
+flask
