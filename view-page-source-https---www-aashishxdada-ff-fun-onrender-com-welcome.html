@@ -1,0 +1,3487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To MINI CREATOR</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="style" href="/static/style.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="container">
+        <header>
+            <h1>Welcome To MINI CREATOR</h1>
+            <!-- Social Links Section -->
+            <div class="social-links">
+                <a href="https://discord.gg/ThJyZQjkMr" target="_blank" class="social-button discord">
+                    <i class="fab fa-discord"></i> Join Discord
+                </a>
+                <a href="https://t.me/dadaffproxy" target="_blank" class="social-button telegram">
+                    <i class="fab fa-telegram-plane"></i> Join Telegram
+                </a>
+                <a href="https://youtube.com/@aashish-yt69?si=2GA0Gg7IC4107a6Q" target="_blank" class="social-button youtube">
+                    <i class="fab fa-youtube"></i> Subscribe YouTube
+                </a>
+            </div>
+        </header>
+        
+        <!-- Monitoring Dashboard Section (New Vertical Light Theme) -->
+        <div class="monitoring-dashboard" id="monitoring-dashboard">
+            <div class="dashboard-header-container" id="toggle-dashboard">
+                <h2>User Monitoring <span id="user-count-display">0/1000</span></h2>
+                <i class="fas fa-plus toggle-icon" id="toggle-icon"></i> 
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="monitoring-grid">
+                    <div class="metric-card">
+                        <div class="metric-title">Requests Per Minute</div>
+                        <div class="metric-value" id="rpm-value">0</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-title">Unique Users Per Minute</div>
+                        <div class="metric-value" id="users-minute-value">0</div>
+                    </div>
+
+                </div>
+                <div class="last-updated" id="last-updated">Loading data...</div>
+            </div>
+        </div>
+        
+        <div class="input-section">
+            <div class="input-group">
+                <label for="server"><i class="fas fa-server"></i> Server:</label>
+                <select id="server" class="server-select">
+                    <option value="india">India Server</option>
+                    <option value="bangladesh">Bangladesh Server</option>
+                    <option value="pakistan">Pakistan Server</option>
+                    <option value="taiwan">Taiwan Server</option>
+                    <option value="thailand">Thailand Server</option>
+                    <option value="indonesia">Indonesia Server</option>
+                    <option value="emea">EMEA Server</option>
+                    <option value="brazil">Brazil Server</option>
+                    <option value="singapore">Singapore Server</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="team-code"><i class="fas fa-users"></i> Team Code:</label>
+                <input type="text" id="team-code" placeholder="Enter team code">
+            </div>
+            <div class="uid-grid">
+                <div class="input-group">
+                    <label for="uid1"><i class="fas fa-user"></i> UID 1:</label>
+                    <input type="text" class="uid-input" id="uid1" placeholder="Required">
+                </div>
+                 <div class="input-group">
+                    <label for="uid2"><i class="fas fa-user"></i> UID 2:</label>
+                    <input type="text" class="uid-input" id="uid2" placeholder="Optional">
+                </div>
+                 <div class="input-group">
+                    <label for="uid3"><i class="fas fa-user"></i> UID 3:</label>
+                    <input type="text" class="uid-input" id="uid3" placeholder="Optional">
+                </div>
+                 <div class="input-group">
+                    <label for="uid4"><i class="fas fa-user"></i> UID 4:</label>
+                    <input type="text" class="uid-input" id="uid4" placeholder="Optional">
+                </div>
+            </div>
+        </div>
+
+        <div class="result-display">
+            <h3>Result:</h3>
+            <pre id="result-box" class="api-url-box">Ready. Fill in the details and send an emote.</pre>
+        </div>
+        
+        <div class="emote-list" id="emote-list">
+            
+            <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042007.png" alt="Emote 909042007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042007</p>
+                    <p class="emote-id">ID: 909042007</p>
+                </div>
+                <button class="send-button" data-emote-id="909042007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909051003.png" alt="Emote 909051003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909051003</p>
+                    <p class="emote-id">ID: 909051003</p>
+                </div>
+                <button class="send-button" data-emote-id="909051003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909033002.png" alt="Emote 909033002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909033002</p>
+                    <p class="emote-id">ID: 909033002</p>
+                </div>
+                <button class="send-button" data-emote-id="909033002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041005.png" alt="Emote 909041005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041005</p>
+                    <p class="emote-id">ID: 909041005</p>
+                </div>
+                <button class="send-button" data-emote-id="909041005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038010.png" alt="Emote 909038010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038010</p>
+                    <p class="emote-id">ID: 909038010</p>
+                </div>
+                <button class="send-button" data-emote-id="909038010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039011.png" alt="Emote 909039011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039011</p>
+                    <p class="emote-id">ID: 909039011</p>
+                </div>
+                <button class="send-button" data-emote-id="909039011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040010.png" alt="Emote 909040010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040010</p>
+                    <p class="emote-id">ID: 909040010</p>
+                </div>
+                <button class="send-button" data-emote-id="909040010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000081.png" alt="Emote 909000081" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000081</p>
+                    <p class="emote-id">ID: 909000081</p>
+                </div>
+                <button class="send-button" data-emote-id="909000081">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000085.png" alt="Emote 909000085" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000085</p>
+                    <p class="emote-id">ID: 909000085</p>
+                </div>
+                <button class="send-button" data-emote-id="909000085">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000063.png" alt="Emote 909000063" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000063</p>
+                    <p class="emote-id">ID: 909000063</p>
+                </div>
+                <button class="send-button" data-emote-id="909000063">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000075.png" alt="Emote 909000075" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000075</p>
+                    <p class="emote-id">ID: 909000075</p>
+                </div>
+                <button class="send-button" data-emote-id="909000075">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909033001.png" alt="Emote 909033001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909033001</p>
+                    <p class="emote-id">ID: 909033001</p>
+                </div>
+                <button class="send-button" data-emote-id="909033001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000090.png" alt="Emote 909000090" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000090</p>
+                    <p class="emote-id">ID: 909000090</p>
+                </div>
+                <button class="send-button" data-emote-id="909000090">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000068.png" alt="Emote 909000068" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000068</p>
+                    <p class="emote-id">ID: 909000068</p>
+                </div>
+                <button class="send-button" data-emote-id="909000068">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000098.png" alt="Emote 909000098" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000098</p>
+                    <p class="emote-id">ID: 909000098</p>
+                </div>
+                <button class="send-button" data-emote-id="909000098">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035007.png" alt="Emote 909035007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035007</p>
+                    <p class="emote-id">ID: 909035007</p>
+                </div>
+                <button class="send-button" data-emote-id="909035007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037011.png" alt="Emote 909037011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037011</p>
+                    <p class="emote-id">ID: 909037011</p>
+                </div>
+                <button class="send-button" data-emote-id="909037011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038012.png" alt="Emote 909038012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038012</p>
+                    <p class="emote-id">ID: 909038012</p>
+                </div>
+                <button class="send-button" data-emote-id="909038012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035012.png" alt="Emote 909035012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035012</p>
+                    <p class="emote-id">ID: 909035012</p>
+                </div>
+                <button class="send-button" data-emote-id="909035012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042008.png" alt="Emote 909042008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042008</p>
+                    <p class="emote-id">ID: 909042008</p>
+                </div>
+                <button class="send-button" data-emote-id="909042008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000001.png" alt="Emote 909000001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000001</p>
+                    <p class="emote-id">ID: 909000001</p>
+                </div>
+                <button class="send-button" data-emote-id="909000001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000002.png" alt="Emote 909000002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000002</p>
+                    <p class="emote-id">ID: 909000002</p>
+                </div>
+                <button class="send-button" data-emote-id="909000002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000003.png" alt="Emote 909000003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000003</p>
+                    <p class="emote-id">ID: 909000003</p>
+                </div>
+                <button class="send-button" data-emote-id="909000003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000004.png" alt="Emote 909000004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000004</p>
+                    <p class="emote-id">ID: 909000004</p>
+                </div>
+                <button class="send-button" data-emote-id="909000004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000005.png" alt="Emote 909000005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000005</p>
+                    <p class="emote-id">ID: 909000005</p>
+                </div>
+                <button class="send-button" data-emote-id="909000005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000006.png" alt="Emote 909000006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000006</p>
+                    <p class="emote-id">ID: 909000006</p>
+                </div>
+                <button class="send-button" data-emote-id="909000006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000007.png" alt="Emote 909000007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000007</p>
+                    <p class="emote-id">ID: 909000007</p>
+                </div>
+                <button class="send-button" data-emote-id="909000007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000008.png" alt="Emote 909000008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000008</p>
+                    <p class="emote-id">ID: 909000008</p>
+                </div>
+                <button class="send-button" data-emote-id="909000008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000009.png" alt="Emote 909000009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000009</p>
+                    <p class="emote-id">ID: 909000009</p>
+                </div>
+                <button class="send-button" data-emote-id="909000009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000010.png" alt="Emote 909000010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000010</p>
+                    <p class="emote-id">ID: 909000010</p>
+                </div>
+                <button class="send-button" data-emote-id="909000010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000011.png" alt="Emote 909000011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000011</p>
+                    <p class="emote-id">ID: 909000011</p>
+                </div>
+                <button class="send-button" data-emote-id="909000011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000012.png" alt="Emote 909000012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000012</p>
+                    <p class="emote-id">ID: 909000012</p>
+                </div>
+                <button class="send-button" data-emote-id="909000012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000013.png" alt="Emote 909000013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000013</p>
+                    <p class="emote-id">ID: 909000013</p>
+                </div>
+                <button class="send-button" data-emote-id="909000013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000014.png" alt="Emote 909000014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000014</p>
+                    <p class="emote-id">ID: 909000014</p>
+                </div>
+                <button class="send-button" data-emote-id="909000014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000015.png" alt="Emote 909000015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000015</p>
+                    <p class="emote-id">ID: 909000015</p>
+                </div>
+                <button class="send-button" data-emote-id="909000015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000016.png" alt="Emote 909000016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000016</p>
+                    <p class="emote-id">ID: 909000016</p>
+                </div>
+                <button class="send-button" data-emote-id="909000016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000017.png" alt="Emote 909000017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000017</p>
+                    <p class="emote-id">ID: 909000017</p>
+                </div>
+                <button class="send-button" data-emote-id="909000017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000018.png" alt="Emote 909000018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000018</p>
+                    <p class="emote-id">ID: 909000018</p>
+                </div>
+                <button class="send-button" data-emote-id="909000018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000019.png" alt="Emote 909000019" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000019</p>
+                    <p class="emote-id">ID: 909000019</p>
+                </div>
+                <button class="send-button" data-emote-id="909000019">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000020.png" alt="Emote 909000020" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000020</p>
+                    <p class="emote-id">ID: 909000020</p>
+                </div>
+                <button class="send-button" data-emote-id="909000020">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000021.png" alt="Emote 909000021" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000021</p>
+                    <p class="emote-id">ID: 909000021</p>
+                </div>
+                <button class="send-button" data-emote-id="909000021">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000022.png" alt="Emote 909000022" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000022</p>
+                    <p class="emote-id">ID: 909000022</p>
+                </div>
+                <button class="send-button" data-emote-id="909000022">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000023.png" alt="Emote 909000023" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000023</p>
+                    <p class="emote-id">ID: 909000023</p>
+                </div>
+                <button class="send-button" data-emote-id="909000023">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000024.png" alt="Emote 909000024" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000024</p>
+                    <p class="emote-id">ID: 909000024</p>
+                </div>
+                <button class="send-button" data-emote-id="909000024">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000025.png" alt="Emote 909000025" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000025</p>
+                    <p class="emote-id">ID: 909000025</p>
+                </div>
+                <button class="send-button" data-emote-id="909000025">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000026.png" alt="Emote 909000026" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000026</p>
+                    <p class="emote-id">ID: 909000026</p>
+                </div>
+                <button class="send-button" data-emote-id="909000026">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000027.png" alt="Emote 909000027" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000027</p>
+                    <p class="emote-id">ID: 909000027</p>
+                </div>
+                <button class="send-button" data-emote-id="909000027">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000028.png" alt="Emote 909000028" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000028</p>
+                    <p class="emote-id">ID: 909000028</p>
+                </div>
+                <button class="send-button" data-emote-id="909000028">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000029.png" alt="Emote 909000029" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000029</p>
+                    <p class="emote-id">ID: 909000029</p>
+                </div>
+                <button class="send-button" data-emote-id="909000029">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000031.png" alt="Emote 909000031" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000031</p>
+                    <p class="emote-id">ID: 909000031</p>
+                </div>
+                <button class="send-button" data-emote-id="909000031">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000032.png" alt="Emote 909000032" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000032</p>
+                    <p class="emote-id">ID: 909000032</p>
+                </div>
+                <button class="send-button" data-emote-id="909000032">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000033.png" alt="Emote 909000033" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000033</p>
+                    <p class="emote-id">ID: 909000033</p>
+                </div>
+                <button class="send-button" data-emote-id="909000033">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000034.png" alt="Emote 909000034" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000034</p>
+                    <p class="emote-id">ID: 909000034</p>
+                </div>
+                <button class="send-button" data-emote-id="909000034">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000035.png" alt="Emote 909000035" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000035</p>
+                    <p class="emote-id">ID: 909000035</p>
+                </div>
+                <button class="send-button" data-emote-id="909000035">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000036.png" alt="Emote 909000036" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000036</p>
+                    <p class="emote-id">ID: 909000036</p>
+                </div>
+                <button class="send-button" data-emote-id="909000036">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000037.png" alt="Emote 909000037" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000037</p>
+                    <p class="emote-id">ID: 909000037</p>
+                </div>
+                <button class="send-button" data-emote-id="909000037">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000038.png" alt="Emote 909000038" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000038</p>
+                    <p class="emote-id">ID: 909000038</p>
+                </div>
+                <button class="send-button" data-emote-id="909000038">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000039.png" alt="Emote 909000039" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000039</p>
+                    <p class="emote-id">ID: 909000039</p>
+                </div>
+                <button class="send-button" data-emote-id="909000039">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000040.png" alt="Emote 909000040" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000040</p>
+                    <p class="emote-id">ID: 909000040</p>
+                </div>
+                <button class="send-button" data-emote-id="909000040">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000041.png" alt="Emote 909000041" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000041</p>
+                    <p class="emote-id">ID: 909000041</p>
+                </div>
+                <button class="send-button" data-emote-id="909000041">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000042.png" alt="Emote 909000042" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000042</p>
+                    <p class="emote-id">ID: 909000042</p>
+                </div>
+                <button class="send-button" data-emote-id="909000042">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000043.png" alt="Emote 909000043" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000043</p>
+                    <p class="emote-id">ID: 909000043</p>
+                </div>
+                <button class="send-button" data-emote-id="909000043">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000044.png" alt="Emote 909000044" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000044</p>
+                    <p class="emote-id">ID: 909000044</p>
+                </div>
+                <button class="send-button" data-emote-id="909000044">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000045.png" alt="Emote 909000045" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000045</p>
+                    <p class="emote-id">ID: 909000045</p>
+                </div>
+                <button class="send-button" data-emote-id="909000045">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000046.png" alt="Emote 909000046" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000046</p>
+                    <p class="emote-id">ID: 909000046</p>
+                </div>
+                <button class="send-button" data-emote-id="909000046">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000047.png" alt="Emote 909000047" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000047</p>
+                    <p class="emote-id">ID: 909000047</p>
+                </div>
+                <button class="send-button" data-emote-id="909000047">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000048.png" alt="Emote 909000048" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000048</p>
+                    <p class="emote-id">ID: 909000048</p>
+                </div>
+                <button class="send-button" data-emote-id="909000048">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000049.png" alt="Emote 909000049" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000049</p>
+                    <p class="emote-id">ID: 909000049</p>
+                </div>
+                <button class="send-button" data-emote-id="909000049">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000051.png" alt="Emote 909000051" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000051</p>
+                    <p class="emote-id">ID: 909000051</p>
+                </div>
+                <button class="send-button" data-emote-id="909000051">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000052.png" alt="Emote 909000052" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000052</p>
+                    <p class="emote-id">ID: 909000052</p>
+                </div>
+                <button class="send-button" data-emote-id="909000052">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000053.png" alt="Emote 909000053" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000053</p>
+                    <p class="emote-id">ID: 909000053</p>
+                </div>
+                <button class="send-button" data-emote-id="909000053">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000054.png" alt="Emote 909000054" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000054</p>
+                    <p class="emote-id">ID: 909000054</p>
+                </div>
+                <button class="send-button" data-emote-id="909000054">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000055.png" alt="Emote 909000055" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000055</p>
+                    <p class="emote-id">ID: 909000055</p>
+                </div>
+                <button class="send-button" data-emote-id="909000055">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000079.png" alt="Emote 909000079" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000079</p>
+                    <p class="emote-id">ID: 909000079</p>
+                </div>
+                <button class="send-button" data-emote-id="909000079">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000080.png" alt="Emote 909000080" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000080</p>
+                    <p class="emote-id">ID: 909000080</p>
+                </div>
+                <button class="send-button" data-emote-id="909000080">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000082.png" alt="Emote 909000082" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000082</p>
+                    <p class="emote-id">ID: 909000082</p>
+                </div>
+                <button class="send-button" data-emote-id="909000082">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000083.png" alt="Emote 909000083" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000083</p>
+                    <p class="emote-id">ID: 909000083</p>
+                </div>
+                <button class="send-button" data-emote-id="909000083">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000084.png" alt="Emote 909000084" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000084</p>
+                    <p class="emote-id">ID: 909000084</p>
+                </div>
+                <button class="send-button" data-emote-id="909000084">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000086.png" alt="Emote 909000086" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000086</p>
+                    <p class="emote-id">ID: 909000086</p>
+                </div>
+                <button class="send-button" data-emote-id="909000086">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000087.png" alt="Emote 909000087" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000087</p>
+                    <p class="emote-id">ID: 909000087</p>
+                </div>
+                <button class="send-button" data-emote-id="909000087">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000088.png" alt="Emote 909000088" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000088</p>
+                    <p class="emote-id">ID: 909000088</p>
+                </div>
+                <button class="send-button" data-emote-id="909000088">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000089.png" alt="Emote 909000089" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000089</p>
+                    <p class="emote-id">ID: 909000089</p>
+                </div>
+                <button class="send-button" data-emote-id="909000089">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000091.png" alt="Emote 909000091" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000091</p>
+                    <p class="emote-id">ID: 909000091</p>
+                </div>
+                <button class="send-button" data-emote-id="909000091">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000092.png" alt="Emote 909000092" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000092</p>
+                    <p class="emote-id">ID: 909000092</p>
+                </div>
+                <button class="send-button" data-emote-id="909000092">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000093.png" alt="Emote 909000093" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000093</p>
+                    <p class="emote-id">ID: 909000093</p>
+                </div>
+                <button class="send-button" data-emote-id="909000093">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000094.png" alt="Emote 909000094" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000094</p>
+                    <p class="emote-id">ID: 909000094</p>
+                </div>
+                <button class="send-button" data-emote-id="909000094">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000095.png" alt="Emote 909000095" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000095</p>
+                    <p class="emote-id">ID: 909000095</p>
+                </div>
+                <button class="send-button" data-emote-id="909000095">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000096.png" alt="Emote 909000096" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000096</p>
+                    <p class="emote-id">ID: 909000096</p>
+                </div>
+                <button class="send-button" data-emote-id="909000096">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000097.png" alt="Emote 909000097" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000097</p>
+                    <p class="emote-id">ID: 909000097</p>
+                </div>
+                <button class="send-button" data-emote-id="909000097">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000099.png" alt="Emote 909000099" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000099</p>
+                    <p class="emote-id">ID: 909000099</p>
+                </div>
+                <button class="send-button" data-emote-id="909000099">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000100.png" alt="Emote 909000100" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000100</p>
+                    <p class="emote-id">ID: 909000100</p>
+                </div>
+                <button class="send-button" data-emote-id="909000100">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000101.png" alt="Emote 909000101" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000101</p>
+                    <p class="emote-id">ID: 909000101</p>
+                </div>
+                <button class="send-button" data-emote-id="909000101">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000102.png" alt="Emote 909000102" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000102</p>
+                    <p class="emote-id">ID: 909000102</p>
+                </div>
+                <button class="send-button" data-emote-id="909000102">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000103.png" alt="Emote 909000103" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000103</p>
+                    <p class="emote-id">ID: 909000103</p>
+                </div>
+                <button class="send-button" data-emote-id="909000103">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000104.png" alt="Emote 909000104" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000104</p>
+                    <p class="emote-id">ID: 909000104</p>
+                </div>
+                <button class="send-button" data-emote-id="909000104">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000105.png" alt="Emote 909000105" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000105</p>
+                    <p class="emote-id">ID: 909000105</p>
+                </div>
+                <button class="send-button" data-emote-id="909000105">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000106.png" alt="Emote 909000106" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000106</p>
+                    <p class="emote-id">ID: 909000106</p>
+                </div>
+                <button class="send-button" data-emote-id="909000106">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000107.png" alt="Emote 909000107" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000107</p>
+                    <p class="emote-id">ID: 909000107</p>
+                </div>
+                <button class="send-button" data-emote-id="909000107">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000108.png" alt="Emote 909000108" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000108</p>
+                    <p class="emote-id">ID: 909000108</p>
+                </div>
+                <button class="send-button" data-emote-id="909000108">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049010.png" alt="Emote 909049010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049010</p>
+                    <p class="emote-id">ID: 909000109</p>
+                </div>
+                <button class="send-button" data-emote-id="909049010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909034003.png" alt="Emote 909034003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909034003</p>
+                    <p class="emote-id">ID: 909000110</p>
+                </div>
+                <button class="send-button" data-emote-id="909034003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036006.png" alt="Emote 909036006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036006</p>
+                    <p class="emote-id">ID: 909036006</p>
+                </div>
+                <button class="send-button" data-emote-id="909036006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039013.png" alt="Emote 909039013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039013</p>
+                    <p class="emote-id">ID: 909039013</p>
+                </div>
+                <button class="send-button" data-emote-id="909039013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037003.png" alt="Emote 909037003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037003</p>
+                    <p class="emote-id">ID: 909037003</p>
+                </div>
+                <button class="send-button" data-emote-id="909037003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039004.png" alt="Emote 909039004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039004</p>
+                    <p class="emote-id">ID: 909039004</p>
+                </div>
+                <button class="send-button" data-emote-id="909039004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040004.png" alt="Emote 909040004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040004</p>
+                    <p class="emote-id">ID: 909040004</p>
+                </div>
+                <button class="send-button" data-emote-id="909040004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044015.png" alt="Emote 909044015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044015</p>
+                    <p class="emote-id">ID: 909044015</p>
+                </div>
+                <button class="send-button" data-emote-id="909044015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045012.png" alt="Emote 909045012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045012</p>
+                    <p class="emote-id">ID: 909045012</p>
+                </div>
+                <button class="send-button" data-emote-id="909045012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046004.png" alt="Emote 909046004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046004</p>
+                    <p class="emote-id">ID: 909046004</p>
+                </div>
+                <button class="send-button" data-emote-id="909046004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041002.png" alt="Emote 909041002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041002</p>
+                    <p class="emote-id">ID: 909041002</p>
+                </div>
+                <button class="send-button" data-emote-id="909041002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041003.png" alt="Emote 909041003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041003</p>
+                    <p class="emote-id">ID: 909041003</p>
+                </div>
+                <button class="send-button" data-emote-id="909041003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000121.png" alt="Emote 909000121" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000121</p>
+                    <p class="emote-id">ID: 909000121</p>
+                </div>
+                <button class="send-button" data-emote-id="909000121">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000122.png" alt="Emote 909000122" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000122</p>
+                    <p class="emote-id">ID: 909000122</p>
+                </div>
+                <button class="send-button" data-emote-id="909000122">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000123.png" alt="Emote 909000123" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000123</p>
+                    <p class="emote-id">ID: 909000123</p>
+                </div>
+                <button class="send-button" data-emote-id="909000123">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000124.png" alt="Emote 909000124" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000124</p>
+                    <p class="emote-id">ID: 909000124</p>
+                </div>
+                <button class="send-button" data-emote-id="909000124">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000125.png" alt="Emote 909000125" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000125</p>
+                    <p class="emote-id">ID: 909000125</p>
+                </div>
+                <button class="send-button" data-emote-id="909000125">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000126.png" alt="Emote 909000126" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000126</p>
+                    <p class="emote-id">ID: 909000126</p>
+                </div>
+                <button class="send-button" data-emote-id="909000126">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000127.png" alt="Emote 909000127" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000127</p>
+                    <p class="emote-id">ID: 909000127</p>
+                </div>
+                <button class="send-button" data-emote-id="909000127">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000128.png" alt="Emote 909000128" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000128</p>
+                    <p class="emote-id">ID: 909000128</p>
+                </div>
+                <button class="send-button" data-emote-id="909000128">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000129.png" alt="Emote 909000129" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000129</p>
+                    <p class="emote-id">ID: 909000129</p>
+                </div>
+                <button class="send-button" data-emote-id="909000129">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000130.png" alt="Emote 909000130" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000130</p>
+                    <p class="emote-id">ID: 909000130</p>
+                </div>
+                <button class="send-button" data-emote-id="909000130">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000131.png" alt="Emote 909000131" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000131</p>
+                    <p class="emote-id">ID: 909000131</p>
+                </div>
+                <button class="send-button" data-emote-id="909000131">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000132.png" alt="Emote 909000132" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000132</p>
+                    <p class="emote-id">ID: 909000132</p>
+                </div>
+                <button class="send-button" data-emote-id="909000132">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000133.png" alt="Emote 909000133" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000133</p>
+                    <p class="emote-id">ID: 909000133</p>
+                </div>
+                <button class="send-button" data-emote-id="909000133">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000134.png" alt="Emote 909000134" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000134</p>
+                    <p class="emote-id">ID: 909000134</p>
+                </div>
+                <button class="send-button" data-emote-id="909000134">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000135.png" alt="Emote 909000135" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000135</p>
+                    <p class="emote-id">ID: 909000135</p>
+                </div>
+                <button class="send-button" data-emote-id="909000135">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000136.png" alt="Emote 909000136" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000136</p>
+                    <p class="emote-id">ID: 909000136</p>
+                </div>
+                <button class="send-button" data-emote-id="909000136">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000137.png" alt="Emote 909000137" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000137</p>
+                    <p class="emote-id">ID: 909000137</p>
+                </div>
+                <button class="send-button" data-emote-id="909000137">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000138.png" alt="Emote 909000138" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000138</p>
+                    <p class="emote-id">ID: 909000138</p>
+                </div>
+                <button class="send-button" data-emote-id="909000138">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000139.png" alt="Emote 909000139" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000139</p>
+                    <p class="emote-id">ID: 909000139</p>
+                </div>
+                <button class="send-button" data-emote-id="909000139">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000140.png" alt="Emote 909000140" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000140</p>
+                    <p class="emote-id">ID: 909000140</p>
+                </div>
+                <button class="send-button" data-emote-id="909000140">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000141.png" alt="Emote 909000141" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000141</p>
+                    <p class="emote-id">ID: 909000141</p>
+                </div>
+                <button class="send-button" data-emote-id="909000141">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000142.png" alt="Emote 909000142" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909000142</p>
+                    <p class="emote-id">ID: 909000142</p>
+                </div>
+                <button class="send-button" data-emote-id="909000142">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035010.png" alt="Emote 909035010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035010</p>
+                    <p class="emote-id">ID: 909035010</p>
+                </div>
+                <button class="send-button" data-emote-id="909035010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035011.png" alt="Emote 909035011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035011</p>
+                    <p class="emote-id">ID: 909035011</p>
+                </div>
+                <button class="send-button" data-emote-id="909035011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035013.png" alt="Emote 909035013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035013</p>
+                    <p class="emote-id">ID: 909035013</p>
+                </div>
+                <button class="send-button" data-emote-id="909035013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035014.png" alt="Emote 909035014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035014</p>
+                    <p class="emote-id">ID: 909035014</p>
+                </div>
+                <button class="send-button" data-emote-id="909035014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909035015.png" alt="Emote 909035015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909035015</p>
+                    <p class="emote-id">ID: 909035015</p>
+                </div>
+                <button class="send-button" data-emote-id="909035015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036001.png" alt="Emote 909036001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036001</p>
+                    <p class="emote-id">ID: 909036001</p>
+                </div>
+                <button class="send-button" data-emote-id="909036001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036002.png" alt="Emote 909036002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036002</p>
+                    <p class="emote-id">ID: 909036002</p>
+                </div>
+                <button class="send-button" data-emote-id="909036002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036003.png" alt="Emote 909036003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036003</p>
+                    <p class="emote-id">ID: 909036003</p>
+                </div>
+                <button class="send-button" data-emote-id="909036003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036004.png" alt="Emote 909036004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036004</p>
+                    <p class="emote-id">ID: 909036004</p>
+                </div>
+                <button class="send-button" data-emote-id="909036004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036005.png" alt="Emote 909036005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036005</p>
+                    <p class="emote-id">ID: 909036005</p>
+                </div>
+                <button class="send-button" data-emote-id="909036005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036006.png" alt="Emote 909036006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036006</p>
+                    <p class="emote-id">ID: 909036006</p>
+                </div>
+                <button class="send-button" data-emote-id="909036006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036008.png" alt="Emote 909036008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036008</p>
+                    <p class="emote-id">ID: 909036008</p>
+                </div>
+                <button class="send-button" data-emote-id="909036008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036009.png" alt="Emote 909036009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036009</p>
+                    <p class="emote-id">ID: 909036009</p>
+                </div>
+                <button class="send-button" data-emote-id="909036009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036010.png" alt="Emote 909036010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036010</p>
+                    <p class="emote-id">ID: 909036010</p>
+                </div>
+                <button class="send-button" data-emote-id="909036010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036011.png" alt="Emote 909036011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036011</p>
+                    <p class="emote-id">ID: 909036011</p>
+                </div>
+                <button class="send-button" data-emote-id="909036011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036012.png" alt="Emote 909036012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036012</p>
+                    <p class="emote-id">ID: 909036012</p>
+                </div>
+                <button class="send-button" data-emote-id="909036012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909036014.png" alt="Emote 909036014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909036014</p>
+                    <p class="emote-id">ID: 909036014</p>
+                </div>
+                <button class="send-button" data-emote-id="909036014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037001.png" alt="Emote 909037001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037001</p>
+                    <p class="emote-id">ID: 909037001</p>
+                </div>
+                <button class="send-button" data-emote-id="909037001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037002.png" alt="Emote 909037002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037002</p>
+                    <p class="emote-id">ID: 909037002</p>
+                </div>
+                <button class="send-button" data-emote-id="909037002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037003.png" alt="Emote 909037003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037003</p>
+                    <p class="emote-id">ID: 909037003</p>
+                </div>
+                <button class="send-button" data-emote-id="909037003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037004.png" alt="Emote 909037004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037004</p>
+                    <p class="emote-id">ID: 909037004</p>
+                </div>
+                <button class="send-button" data-emote-id="909037004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037005.png" alt="Emote 909037005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037005</p>
+                    <p class="emote-id">ID: 909037005</p>
+                </div>
+                <button class="send-button" data-emote-id="909037005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037006.png" alt="Emote 909037006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037006</p>
+                    <p class="emote-id">ID: 909037006</p>
+                </div>
+                <button class="send-button" data-emote-id="909037006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037007.png" alt="Emote 909037007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037007</p>
+                    <p class="emote-id">ID: 909037007</p>
+                </div>
+                <button class="send-button" data-emote-id="909037007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037008.png" alt="Emote 909037008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037008</p>
+                    <p class="emote-id">ID: 909037008</p>
+                </div>
+                <button class="send-button" data-emote-id="909037008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037009.png" alt="Emote 909037009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037009</p>
+                    <p class="emote-id">ID: 909037009</p>
+                </div>
+                <button class="send-button" data-emote-id="909037009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037010.png" alt="Emote 909037010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037010</p>
+                    <p class="emote-id">ID: 909037010</p>
+                </div>
+                <button class="send-button" data-emote-id="909037010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909037012.png" alt="Emote 909037012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909037012</p>
+                    <p class="emote-id">ID: 909037012</p>
+                </div>
+                <button class="send-button" data-emote-id="909037012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038001.png" alt="Emote 909038001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038001</p>
+                    <p class="emote-id">ID: 909038001</p>
+                </div>
+                <button class="send-button" data-emote-id="909038001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038002.png" alt="Emote 909038002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038002</p>
+                    <p class="emote-id">ID: 909038002</p>
+                </div>
+                <button class="send-button" data-emote-id="909038002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038003.png" alt="Emote 909038003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038003</p>
+                    <p class="emote-id">ID: 909038003</p>
+                </div>
+                <button class="send-button" data-emote-id="909038003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038004.png" alt="Emote 909038004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038004</p>
+                    <p class="emote-id">ID: 909038004</p>
+                </div>
+                <button class="send-button" data-emote-id="909038004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038005.png" alt="Emote 909038005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038005</p>
+                    <p class="emote-id">ID: 909038005</p>
+                </div>
+                <button class="send-button" data-emote-id="909038005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038006.png" alt="Emote 909038006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038006</p>
+                    <p class="emote-id">ID: 909038006</p>
+                </div>
+                <button class="send-button" data-emote-id="909038006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038008.png" alt="Emote 909038008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038008</p>
+                    <p class="emote-id">ID: 909038008</p>
+                </div>
+                <button class="send-button" data-emote-id="909038008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038009.png" alt="Emote 909038009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038009</p>
+                    <p class="emote-id">ID: 909038009</p>
+                </div>
+                <button class="send-button" data-emote-id="909038009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038011.png" alt="Emote 909038011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038011</p>
+                    <p class="emote-id">ID: 909038011</p>
+                </div>
+                <button class="send-button" data-emote-id="909038011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909038013.png" alt="Emote 909038013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909038013</p>
+                    <p class="emote-id">ID: 909038013</p>
+                </div>
+                <button class="send-button" data-emote-id="909038013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039001.png" alt="Emote 909039001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039001</p>
+                    <p class="emote-id">ID: 909039001</p>
+                </div>
+                <button class="send-button" data-emote-id="909039001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039002.png" alt="Emote 909039002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039002</p>
+                    <p class="emote-id">ID: 909039002</p>
+                </div>
+                <button class="send-button" data-emote-id="909039002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039003.png" alt="Emote 909039003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039003</p>
+                    <p class="emote-id">ID: 909039003</p>
+                </div>
+                <button class="send-button" data-emote-id="909039003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039004.png" alt="Emote 909039004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039004</p>
+                    <p class="emote-id">ID: 909039004</p>
+                </div>
+                <button class="send-button" data-emote-id="909039004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039005.png" alt="Emote 909039005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039005</p>
+                    <p class="emote-id">ID: 909039005</p>
+                </div>
+                <button class="send-button" data-emote-id="909039005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039006.png" alt="Emote 909039006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039006</p>
+                    <p class="emote-id">ID: 909039006</p>
+                </div>
+                <button class="send-button" data-emote-id="909039006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039007.png" alt="Emote 909039007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039007</p>
+                    <p class="emote-id">ID: 909039007</p>
+                </div>
+                <button class="send-button" data-emote-id="909039007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039008.png" alt="Emote 909039008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039008</p>
+                    <p class="emote-id">ID: 909039008</p>
+                </div>
+                <button class="send-button" data-emote-id="909039008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039009.png" alt="Emote 909039009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039009</p>
+                    <p class="emote-id">ID: 909039009</p>
+                </div>
+                <button class="send-button" data-emote-id="909039009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039010.png" alt="Emote 909039010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039010</p>
+                    <p class="emote-id">ID: 909039010</p>
+                </div>
+                <button class="send-button" data-emote-id="909039010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039012.png" alt="Emote 909039012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039012</p>
+                    <p class="emote-id">ID: 909039012</p>
+                </div>
+                <button class="send-button" data-emote-id="909039012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039013.png" alt="Emote 909039013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039013</p>
+                    <p class="emote-id">ID: 909039013</p>
+                </div>
+                <button class="send-button" data-emote-id="909039013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909039014.png" alt="Emote 909039014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909039014</p>
+                    <p class="emote-id">ID: 909039014</p>
+                </div>
+                <button class="send-button" data-emote-id="909039014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040001.png" alt="Emote 909040001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040001</p>
+                    <p class="emote-id">ID: 909040001</p>
+                </div>
+                <button class="send-button" data-emote-id="909040001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040002.png" alt="Emote 909040002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040002</p>
+                    <p class="emote-id">ID: 909040002</p>
+                </div>
+                <button class="send-button" data-emote-id="909040002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040003.png" alt="Emote 909040003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040003</p>
+                    <p class="emote-id">ID: 909040003</p>
+                </div>
+                <button class="send-button" data-emote-id="909040003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040004.png" alt="Emote 909040004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040004</p>
+                    <p class="emote-id">ID: 909040004</p>
+                </div>
+                <button class="send-button" data-emote-id="909040004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040005.png" alt="Emote 909040005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040005</p>
+                    <p class="emote-id">ID: 909040005</p>
+                </div>
+                <button class="send-button" data-emote-id="909040005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040006.png" alt="Emote 909040006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040006</p>
+                    <p class="emote-id">ID: 909040006</p>
+                </div>
+                <button class="send-button" data-emote-id="909040006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040008.png" alt="Emote 909040008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040008</p>
+                    <p class="emote-id">ID: 909040008</p>
+                </div>
+                <button class="send-button" data-emote-id="909040008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040009.png" alt="Emote 909040009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040009</p>
+                    <p class="emote-id">ID: 909040009</p>
+                </div>
+                <button class="send-button" data-emote-id="909040009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040011.png" alt="Emote 909040011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040011</p>
+                    <p class="emote-id">ID: 909040011</p>
+                </div>
+                <button class="send-button" data-emote-id="909040011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040012.png" alt="Emote 909040012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040012</p>
+                    <p class="emote-id">ID: 909040012</p>
+                </div>
+                <button class="send-button" data-emote-id="909040012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909040013.png" alt="Emote 909040013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909040013</p>
+                    <p class="emote-id">ID: 909040013</p>
+                </div>
+                <button class="send-button" data-emote-id="909040013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041001.png" alt="Emote 909041001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041001</p>
+                    <p class="emote-id">ID: 909041001</p>
+                </div>
+                <button class="send-button" data-emote-id="909041001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041002.png" alt="Emote 909041002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041002</p>
+                    <p class="emote-id">ID: 909041002</p>
+                </div>
+                <button class="send-button" data-emote-id="909041002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041003.png" alt="Emote 909041003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041003</p>
+                    <p class="emote-id">ID: 909041003</p>
+                </div>
+                <button class="send-button" data-emote-id="909041003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041004.png" alt="Emote 909041004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041004</p>
+                    <p class="emote-id">ID: 909041004</p>
+                </div>
+                <button class="send-button" data-emote-id="909041004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041006.png" alt="Emote 909041006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041006</p>
+                    <p class="emote-id">ID: 909041006</p>
+                </div>
+                <button class="send-button" data-emote-id="909041006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041007.png" alt="Emote 909041007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041007</p>
+                    <p class="emote-id">ID: 909041007</p>
+                </div>
+                <button class="send-button" data-emote-id="909041007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041008.png" alt="Emote 909041008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041008</p>
+                    <p class="emote-id">ID: 909041008</p>
+                </div>
+                <button class="send-button" data-emote-id="909041008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041009.png" alt="Emote 909041009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041009</p>
+                    <p class="emote-id">ID: 909041009</p>
+                </div>
+                <button class="send-button" data-emote-id="909041009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041010.png" alt="Emote 909041010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041010</p>
+                    <p class="emote-id">ID: 909041010</p>
+                </div>
+                <button class="send-button" data-emote-id="909041010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041011.png" alt="Emote 909041011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041011</p>
+                    <p class="emote-id">ID: 909041011</p>
+                </div>
+                <button class="send-button" data-emote-id="909041011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041012.png" alt="Emote 909041012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041012</p>
+                    <p class="emote-id">ID: 909041012</p>
+                </div>
+                <button class="send-button" data-emote-id="909041012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041013.png" alt="Emote 909041013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041013</p>
+                    <p class="emote-id">ID: 909041013</p>
+                </div>
+                <button class="send-button" data-emote-id="909041013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041014.png" alt="Emote 909041014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041014</p>
+                    <p class="emote-id">ID: 909041014</p>
+                </div>
+                <button class="send-button" data-emote-id="909041014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909041015.png" alt="Emote 909041015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909041015</p>
+                    <p class="emote-id">ID: 909041015</p>
+                </div>
+                <button class="send-button" data-emote-id="909041015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042001.png" alt="Emote 909042001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042001</p>
+                    <p class="emote-id">ID: 909042001</p>
+                </div>
+                <button class="send-button" data-emote-id="909042001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042002.png" alt="Emote 909042002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042002</p>
+                    <p class="emote-id">ID: 909042002</p>
+                </div>
+                <button class="send-button" data-emote-id="909042002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042003.png" alt="Emote 909042003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042003</p>
+                    <p class="emote-id">ID: 909042003</p>
+                </div>
+                <button class="send-button" data-emote-id="909042003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042004.png" alt="Emote 909042004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042004</p>
+                    <p class="emote-id">ID: 909042004</p>
+                </div>
+                <button class="send-button" data-emote-id="909042004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042005.png" alt="Emote 909042005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042005</p>
+                    <p class="emote-id">ID: 909042005</p>
+                </div>
+                <button class="send-button" data-emote-id="909042005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042006.png" alt="Emote 909042006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042006</p>
+                    <p class="emote-id">ID: 909042006</p>
+                </div>
+                <button class="send-button" data-emote-id="909042006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042007.png" alt="Emote 909042007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042007</p>
+                    <p class="emote-id">ID: 909042007</p>
+                </div>
+                <button class="send-button" data-emote-id="909042007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042009.png" alt="Emote 909042009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042009</p>
+                    <p class="emote-id">ID: 909042009</p>
+                </div>
+                <button class="send-button" data-emote-id="909042009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042011.png" alt="Emote 909042011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042011</p>
+                    <p class="emote-id">ID: 909042011</p>
+                </div>
+                <button class="send-button" data-emote-id="909042011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042012.png" alt="Emote 909042012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042012</p>
+                    <p class="emote-id">ID: 909042012</p>
+                </div>
+                <button class="send-button" data-emote-id="909042012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042013.png" alt="Emote 909042013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042013</p>
+                    <p class="emote-id">ID: 909042013</p>
+                </div>
+                <button class="send-button" data-emote-id="909042013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042016.png" alt="Emote 909042016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042016</p>
+                    <p class="emote-id">ID: 909042016</p>
+                </div>
+                <button class="send-button" data-emote-id="909042016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042017.png" alt="Emote 909042017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042017</p>
+                    <p class="emote-id">ID: 909042017</p>
+                </div>
+                <button class="send-button" data-emote-id="909042017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909042018.png" alt="Emote 909042018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909042018</p>
+                    <p class="emote-id">ID: 909042018</p>
+                </div>
+                <button class="send-button" data-emote-id="909042018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043001.png" alt="Emote 909043001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043001</p>
+                    <p class="emote-id">ID: 909043001</p>
+                </div>
+                <button class="send-button" data-emote-id="909043001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043002.png" alt="Emote 909043002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043002</p>
+                    <p class="emote-id">ID: 909043002</p>
+                </div>
+                <button class="send-button" data-emote-id="909043002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043003.png" alt="Emote 909043003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043003</p>
+                    <p class="emote-id">ID: 909043003</p>
+                </div>
+                <button class="send-button" data-emote-id="909043003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043004.png" alt="Emote 909043004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043004</p>
+                    <p class="emote-id">ID: 909043004</p>
+                </div>
+                <button class="send-button" data-emote-id="909043004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043005.png" alt="Emote 909043005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043005</p>
+                    <p class="emote-id">ID: 909043005</p>
+                </div>
+                <button class="send-button" data-emote-id="909043005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043006.png" alt="Emote 909043006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043006</p>
+                    <p class="emote-id">ID: 909043006</p>
+                </div>
+                <button class="send-button" data-emote-id="909043006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043007.png" alt="Emote 909043007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043007</p>
+                    <p class="emote-id">ID: 909043007</p>
+                </div>
+                <button class="send-button" data-emote-id="909043007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043008.png" alt="Emote 909043008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043008</p>
+                    <p class="emote-id">ID: 909043008</p>
+                </div>
+                <button class="send-button" data-emote-id="909043008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043009.png" alt="Emote 909043009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043009</p>
+                    <p class="emote-id">ID: 909043009</p>
+                </div>
+                <button class="send-button" data-emote-id="909043009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043010.png" alt="Emote 909043010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043010</p>
+                    <p class="emote-id">ID: 909043010</p>
+                </div>
+                <button class="send-button" data-emote-id="909043010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909043013.png" alt="Emote 909043013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909043013</p>
+                    <p class="emote-id">ID: 909043013</p>
+                </div>
+                <button class="send-button" data-emote-id="909043013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044001.png" alt="Emote 909044001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044001</p>
+                    <p class="emote-id">ID: 909044001</p>
+                </div>
+                <button class="send-button" data-emote-id="909044001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044002.png" alt="Emote 909044002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044002</p>
+                    <p class="emote-id">ID: 909044002</p>
+                </div>
+                <button class="send-button" data-emote-id="909044002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044003.png" alt="Emote 909044003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044003</p>
+                    <p class="emote-id">ID: 909044003</p>
+                </div>
+                <button class="send-button" data-emote-id="909044003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044004.png" alt="Emote 909044004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044004</p>
+                    <p class="emote-id">ID: 909044004</p>
+                </div>
+                <button class="send-button" data-emote-id="909044004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044005.png" alt="Emote 909044005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044005</p>
+                    <p class="emote-id">ID: 909044005</p>
+                </div>
+                <button class="send-button" data-emote-id="909044005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044006.png" alt="Emote 909044006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044006</p>
+                    <p class="emote-id">ID: 909044006</p>
+                </div>
+                <button class="send-button" data-emote-id="909044006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044007.png" alt="Emote 909044007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044007</p>
+                    <p class="emote-id">ID: 909044007</p>
+                </div>
+                <button class="send-button" data-emote-id="909044007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044008.png" alt="Emote 909044008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044008</p>
+                    <p class="emote-id">ID: 909044008</p>
+                </div>
+                <button class="send-button" data-emote-id="909044008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044009.png" alt="Emote 909044009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044009</p>
+                    <p class="emote-id">ID: 909044009</p>
+                </div>
+                <button class="send-button" data-emote-id="909044009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044010.png" alt="Emote 909044010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044010</p>
+                    <p class="emote-id">ID: 909044010</p>
+                </div>
+                <button class="send-button" data-emote-id="909044010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044011.png" alt="Emote 909044011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044011</p>
+                    <p class="emote-id">ID: 909044011</p>
+                </div>
+                <button class="send-button" data-emote-id="909044011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044012.png" alt="Emote 909044012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044012</p>
+                    <p class="emote-id">ID: 909044012</p>
+                </div>
+                <button class="send-button" data-emote-id="909044012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044015.png" alt="Emote 909044015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044015</p>
+                    <p class="emote-id">ID: 909044015</p>
+                </div>
+                <button class="send-button" data-emote-id="909044015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909044016.png" alt="Emote 909044016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909044016</p>
+                    <p class="emote-id">ID: 909044016</p>
+                </div>
+                <button class="send-button" data-emote-id="909044016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045001.png" alt="Emote 909045001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045001</p>
+                    <p class="emote-id">ID: 909045001</p>
+                </div>
+                <button class="send-button" data-emote-id="909045001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045002.png" alt="Emote 909045002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045002</p>
+                    <p class="emote-id">ID: 909045002</p>
+                </div>
+                <button class="send-button" data-emote-id="909045002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045003.png" alt="Emote 909045003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045003</p>
+                    <p class="emote-id">ID: 909045003</p>
+                </div>
+                <button class="send-button" data-emote-id="909045003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045004.png" alt="Emote 909045004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045004</p>
+                    <p class="emote-id">ID: 909045004</p>
+                </div>
+                <button class="send-button" data-emote-id="909045004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045005.png" alt="Emote 909045005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045005</p>
+                    <p class="emote-id">ID: 909045005</p>
+                </div>
+                <button class="send-button" data-emote-id="909045005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045006.png" alt="Emote 909045006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045006</p>
+                    <p class="emote-id">ID: 909045006</p>
+                </div>
+                <button class="send-button" data-emote-id="909045006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045007.png" alt="Emote 909045007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045007</p>
+                    <p class="emote-id">ID: 909045007</p>
+                </div>
+                <button class="send-button" data-emote-id="909045007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045008.png" alt="Emote 909045008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045008</p>
+                    <p class="emote-id">ID: 909045008</p>
+                </div>
+                <button class="send-button" data-emote-id="909045008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045009.png" alt="Emote 909045009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045009</p>
+                    <p class="emote-id">ID: 909045009</p>
+                </div>
+                <button class="send-button" data-emote-id="909045009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045010.png" alt="Emote 909045010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045010</p>
+                    <p class="emote-id">ID: 909045010</p>
+                </div>
+                <button class="send-button" data-emote-id="909045010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045011.png" alt="Emote 909045011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045011</p>
+                    <p class="emote-id">ID: 909045011</p>
+                </div>
+                <button class="send-button" data-emote-id="909045011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045012.png" alt="Emote 909045012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045012</p>
+                    <p class="emote-id">ID: 909045012</p>
+                </div>
+                <button class="send-button" data-emote-id="909045012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045015.png" alt="Emote 909045015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045015</p>
+                    <p class="emote-id">ID: 909045015</p>
+                </div>
+                <button class="send-button" data-emote-id="909045015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045016.png" alt="Emote 909045016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045016</p>
+                    <p class="emote-id">ID: 909045016</p>
+                </div>
+                <button class="send-button" data-emote-id="909045016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909045017.png" alt="Emote 909045017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909045017</p>
+                    <p class="emote-id">ID: 909045017</p>
+                </div>
+                <button class="send-button" data-emote-id="909045017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046001.png" alt="Emote 909046001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046001</p>
+                    <p class="emote-id">ID: 909046001</p>
+                </div>
+                <button class="send-button" data-emote-id="909046001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046002.png" alt="Emote 909046002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046002</p>
+                    <p class="emote-id">ID: 909046002</p>
+                </div>
+                <button class="send-button" data-emote-id="909046002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046003.png" alt="Emote 909046003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046003</p>
+                    <p class="emote-id">ID: 909046003</p>
+                </div>
+                <button class="send-button" data-emote-id="909046003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046004.png" alt="Emote 909046004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046004</p>
+                    <p class="emote-id">ID: 909046004</p>
+                </div>
+                <button class="send-button" data-emote-id="909046004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046005.png" alt="Emote 909046005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046005</p>
+                    <p class="emote-id">ID: 909046005</p>
+                </div>
+                <button class="send-button" data-emote-id="909046005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046006.png" alt="Emote 909046006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046006</p>
+                    <p class="emote-id">ID: 909046006</p>
+                </div>
+                <button class="send-button" data-emote-id="909046006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046007.png" alt="Emote 909046007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046007</p>
+                    <p class="emote-id">ID: 909046007</p>
+                </div>
+                <button class="send-button" data-emote-id="909046007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046008.png" alt="Emote 909046008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046008</p>
+                    <p class="emote-id">ID: 909046008</p>
+                </div>
+                <button class="send-button" data-emote-id="909046008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046009.png" alt="Emote 909046009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046009</p>
+                    <p class="emote-id">ID: 909046009</p>
+                </div>
+                <button class="send-button" data-emote-id="909046009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046010.png" alt="Emote 909046010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046010</p>
+                    <p class="emote-id">ID: 909046010</p>
+                </div>
+                <button class="send-button" data-emote-id="909046010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046011.png" alt="Emote 909046011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046011</p>
+                    <p class="emote-id">ID: 909046011</p>
+                </div>
+                <button class="send-button" data-emote-id="909046011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046012.png" alt="Emote 909046012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046012</p>
+                    <p class="emote-id">ID: 909046012</p>
+                </div>
+                <button class="send-button" data-emote-id="909046012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046013.png" alt="Emote 909046013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046013</p>
+                    <p class="emote-id">ID: 909046013</p>
+                </div>
+                <button class="send-button" data-emote-id="909046013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046014.png" alt="Emote 909046014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046014</p>
+                    <p class="emote-id">ID: 909046014</p>
+                </div>
+                <button class="send-button" data-emote-id="909046014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046015.png" alt="Emote 909046015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046015</p>
+                    <p class="emote-id">ID: 909046015</p>
+                </div>
+                <button class="send-button" data-emote-id="909046015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046016.png" alt="Emote 909046016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046016</p>
+                    <p class="emote-id">ID: 909046016</p>
+                </div>
+                <button class="send-button" data-emote-id="909046016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909046017.png" alt="Emote 909046017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909046017</p>
+                    <p class="emote-id">ID: 909046017</p>
+                </div>
+                <button class="send-button" data-emote-id="909046017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047001.png" alt="Emote 909047001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047001</p>
+                    <p class="emote-id">ID: 909047001</p>
+                </div>
+                <button class="send-button" data-emote-id="909047001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047002.png" alt="Emote 909047002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047002</p>
+                    <p class="emote-id">ID: 909047002</p>
+                </div>
+                <button class="send-button" data-emote-id="909047002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047003.png" alt="Emote 909047003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047003</p>
+                    <p class="emote-id">ID: 909047003</p>
+                </div>
+                <button class="send-button" data-emote-id="909047003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047004.png" alt="Emote 909047004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047004</p>
+                    <p class="emote-id">ID: 909047004</p>
+                </div>
+                <button class="send-button" data-emote-id="909047004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047005.png" alt="Emote 909047005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047005</p>
+                    <p class="emote-id">ID: 909047005</p>
+                </div>
+                <button class="send-button" data-emote-id="909047005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047006.png" alt="Emote 909047006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047006</p>
+                    <p class="emote-id">ID: 909047006</p>
+                </div>
+                <button class="send-button" data-emote-id="909047006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047007.png" alt="Emote 909047007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047007</p>
+                    <p class="emote-id">ID: 909047007</p>
+                </div>
+                <button class="send-button" data-emote-id="909047007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047008.png" alt="Emote 909047008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047008</p>
+                    <p class="emote-id">ID: 909047008</p>
+                </div>
+                <button class="send-button" data-emote-id="909047008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047009.png" alt="Emote 909047009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047009</p>
+                    <p class="emote-id">ID: 909047009</p>
+                </div>
+                <button class="send-button" data-emote-id="909047009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047010.png" alt="Emote 909047010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047010</p>
+                    <p class="emote-id">ID: 909047010</p>
+                </div>
+                <button class="send-button" data-emote-id="909047010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047011.png" alt="Emote 909047011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047011</p>
+                    <p class="emote-id">ID: 909047011</p>
+                </div>
+                <button class="send-button" data-emote-id="909047011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047012.png" alt="Emote 909047012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047012</p>
+                    <p class="emote-id">ID: 909047012</p>
+                </div>
+                <button class="send-button" data-emote-id="909047012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047013.png" alt="Emote 909047013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047013</p>
+                    <p class="emote-id">ID: 909047013</p>
+                </div>
+                <button class="send-button" data-emote-id="909047013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047015.png" alt="Emote 909047015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047015</p>
+                    <p class="emote-id">ID: 909047015</p>
+                </div>
+                <button class="send-button" data-emote-id="909047015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047016.png" alt="Emote 909047016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047016</p>
+                    <p class="emote-id">ID: 909047016</p>
+                </div>
+                <button class="send-button" data-emote-id="909047016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047017.png" alt="Emote 909047017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047017</p>
+                    <p class="emote-id">ID: 909047017</p>
+                </div>
+                <button class="send-button" data-emote-id="909047017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047018.png" alt="Emote 909047018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047018</p>
+                    <p class="emote-id">ID: 909047018</p>
+                </div>
+                <button class="send-button" data-emote-id="909047018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909047019.png" alt="Emote 909047019" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909047019</p>
+                    <p class="emote-id">ID: 909047019</p>
+                </div>
+                <button class="send-button" data-emote-id="909047019">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048001.png" alt="Emote 909048001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048001</p>
+                    <p class="emote-id">ID: 909048001</p>
+                </div>
+                <button class="send-button" data-emote-id="909048001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048002.png" alt="Emote 909048002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048002</p>
+                    <p class="emote-id">ID: 909048002</p>
+                </div>
+                <button class="send-button" data-emote-id="909048002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048003.png" alt="Emote 909048003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048003</p>
+                    <p class="emote-id">ID: 909048003</p>
+                </div>
+                <button class="send-button" data-emote-id="909048003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048004.png" alt="Emote 909048004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048004</p>
+                    <p class="emote-id">ID: 909048004</p>
+                </div>
+                <button class="send-button" data-emote-id="909048004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048005.png" alt="Emote 909048005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048005</p>
+                    <p class="emote-id">ID: 909048005</p>
+                </div>
+                <button class="send-button" data-emote-id="909048005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048006.png" alt="Emote 909048006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048006</p>
+                    <p class="emote-id">ID: 909048006</p>
+                </div>
+                <button class="send-button" data-emote-id="909048006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048007.png" alt="Emote 909048007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048007</p>
+                    <p class="emote-id">ID: 909048007</p>
+                </div>
+                <button class="send-button" data-emote-id="909048007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048008.png" alt="Emote 909048008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048008</p>
+                    <p class="emote-id">ID: 909048008</p>
+                </div>
+                <button class="send-button" data-emote-id="909048008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048009.png" alt="Emote 909048009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048009</p>
+                    <p class="emote-id">ID: 909048009</p>
+                </div>
+                <button class="send-button" data-emote-id="909048009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048010.png" alt="Emote 909048010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048010</p>
+                    <p class="emote-id">ID: 909048010</p>
+                </div>
+                <button class="send-button" data-emote-id="909048010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048011.png" alt="Emote 909048011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048011</p>
+                    <p class="emote-id">ID: 909048011</p>
+                </div>
+                <button class="send-button" data-emote-id="909048011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048012.png" alt="Emote 909048012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048012</p>
+                    <p class="emote-id">ID: 909048012</p>
+                </div>
+                <button class="send-button" data-emote-id="909048012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048013.png" alt="Emote 909048013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048013</p>
+                    <p class="emote-id">ID: 909048013</p>
+                </div>
+                <button class="send-button" data-emote-id="909048013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048014.png" alt="Emote 909048014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048014</p>
+                    <p class="emote-id">ID: 909048014</p>
+                </div>
+                <button class="send-button" data-emote-id="909048014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048015.png" alt="Emote 909048015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048015</p>
+                    <p class="emote-id">ID: 909048015</p>
+                </div>
+                <button class="send-button" data-emote-id="909048015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048016.png" alt="Emote 909048016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048016</p>
+                    <p class="emote-id">ID: 909048016</p>
+                </div>
+                <button class="send-button" data-emote-id="909048016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048017.png" alt="Emote 909048017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048017</p>
+                    <p class="emote-id">ID: 909048017</p>
+                </div>
+                <button class="send-button" data-emote-id="909048017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909048018.png" alt="Emote 909048018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909048018</p>
+                    <p class="emote-id">ID: 909048018</p>
+                </div>
+                <button class="send-button" data-emote-id="909048018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049001.png" alt="Emote 909049001" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049001</p>
+                    <p class="emote-id">ID: 909049001</p>
+                </div>
+                <button class="send-button" data-emote-id="909049001">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049002.png" alt="Emote 909049002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049002</p>
+                    <p class="emote-id">ID: 909049002</p>
+                </div>
+                <button class="send-button" data-emote-id="909049002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049003.png" alt="Emote 909049003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049003</p>
+                    <p class="emote-id">ID: 909049003</p>
+                </div>
+                <button class="send-button" data-emote-id="909049003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049004.png" alt="Emote 909049004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049004</p>
+                    <p class="emote-id">ID: 909049004</p>
+                </div>
+                <button class="send-button" data-emote-id="909049004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049005.png" alt="Emote 909049005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049005</p>
+                    <p class="emote-id">ID: 909049005</p>
+                </div>
+                <button class="send-button" data-emote-id="909049005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049006.png" alt="Emote 909049006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049006</p>
+                    <p class="emote-id">ID: 909049006</p>
+                </div>
+                <button class="send-button" data-emote-id="909049006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049007.png" alt="Emote 909049007" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049007</p>
+                    <p class="emote-id">ID: 909049007</p>
+                </div>
+                <button class="send-button" data-emote-id="909049007">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049008.png" alt="Emote 909049008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049008</p>
+                    <p class="emote-id">ID: 909049008</p>
+                </div>
+                <button class="send-button" data-emote-id="909049008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049009.png" alt="Emote 909049009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049009</p>
+                    <p class="emote-id">ID: 909049009</p>
+                </div>
+                <button class="send-button" data-emote-id="909049009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049011.png" alt="Emote 909049011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049011</p>
+                    <p class="emote-id">ID: 909049011</p>
+                </div>
+                <button class="send-button" data-emote-id="909049011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049012.png" alt="Emote 909049012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049012</p>
+                    <p class="emote-id">ID: 909049012</p>
+                </div>
+                <button class="send-button" data-emote-id="909049012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049013.png" alt="Emote 909049013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049013</p>
+                    <p class="emote-id">ID: 909049013</p>
+                </div>
+                <button class="send-button" data-emote-id="909049013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049014.png" alt="Emote 909049014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049014</p>
+                    <p class="emote-id">ID: 909049014</p>
+                </div>
+                <button class="send-button" data-emote-id="909049014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049015.png" alt="Emote 909049015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049015</p>
+                    <p class="emote-id">ID: 909049015</p>
+                </div>
+                <button class="send-button" data-emote-id="909049015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049016.png" alt="Emote 909049016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049016</p>
+                    <p class="emote-id">ID: 909049016</p>
+                </div>
+                <button class="send-button" data-emote-id="909049016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049017.png" alt="Emote 909049017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049017</p>
+                    <p class="emote-id">ID: 909049017</p>
+                </div>
+                <button class="send-button" data-emote-id="909049017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049018.png" alt="Emote 909049018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049018</p>
+                    <p class="emote-id">ID: 909049018</p>
+                </div>
+                <button class="send-button" data-emote-id="909049018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049019.png" alt="Emote 909049019" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049019</p>
+                    <p class="emote-id">ID: 909049019</p>
+                </div>
+                <button class="send-button" data-emote-id="909049019">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049020.png" alt="Emote 909049020" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049020</p>
+                    <p class="emote-id">ID: 909049020</p>
+                </div>
+                <button class="send-button" data-emote-id="909049020">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909049021.png" alt="Emote 909049021" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909049021</p>
+                    <p class="emote-id">ID: 909049021</p>
+                </div>
+                <button class="send-button" data-emote-id="909049021">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050002.png" alt="Emote 909050002" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050002</p>
+                    <p class="emote-id">ID: 909050002</p>
+                </div>
+                <button class="send-button" data-emote-id="909050002">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050003.png" alt="Emote 909050003" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050003</p>
+                    <p class="emote-id">ID: 909050003</p>
+                </div>
+                <button class="send-button" data-emote-id="909050003">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050004.png" alt="Emote 909050004" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050004</p>
+                    <p class="emote-id">ID: 909050004</p>
+                </div>
+                <button class="send-button" data-emote-id="909050004">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050005.png" alt="Emote 909050005" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050005</p>
+                    <p class="emote-id">ID: 909050005</p>
+                </div>
+                <button class="send-button" data-emote-id="909050005">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050006.png" alt="Emote 909050006" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050006</p>
+                    <p class="emote-id">ID: 909050006</p>
+                </div>
+                <button class="send-button" data-emote-id="909050006">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050008.png" alt="Emote 909050008" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050008</p>
+                    <p class="emote-id">ID: 909050008</p>
+                </div>
+                <button class="send-button" data-emote-id="909050008">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050009.png" alt="Emote 909050009" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050009</p>
+                    <p class="emote-id">ID: 909050009</p>
+                </div>
+                <button class="send-button" data-emote-id="909050009">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050010.png" alt="Emote 909050010" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050010</p>
+                    <p class="emote-id">ID: 909050010</p>
+                </div>
+                <button class="send-button" data-emote-id="909050010">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050011.png" alt="Emote 909050011" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050011</p>
+                    <p class="emote-id">ID: 909050011</p>
+                </div>
+                <button class="send-button" data-emote-id="909050011">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050012.png" alt="Emote 909050012" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050012</p>
+                    <p class="emote-id">ID: 909050012</p>
+                </div>
+                <button class="send-button" data-emote-id="909050012">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050013.png" alt="Emote 909050013" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050013</p>
+                    <p class="emote-id">ID: 909050013</p>
+                </div>
+                <button class="send-button" data-emote-id="909050013">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050014.png" alt="Emote 909050014" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050014</p>
+                    <p class="emote-id">ID: 909050014</p>
+                </div>
+                <button class="send-button" data-emote-id="909050014">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050015.png" alt="Emote 909050015" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050015</p>
+                    <p class="emote-id">ID: 909050015</p>
+                </div>
+                <button class="send-button" data-emote-id="909050015">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050016.png" alt="Emote 909050016" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050016</p>
+                    <p class="emote-id">ID: 909050016</p>
+                </div>
+                <button class="send-button" data-emote-id="909050016">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050017.png" alt="Emote 909050017" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050017</p>
+                    <p class="emote-id">ID: 909050017</p>
+                </div>
+                <button class="send-button" data-emote-id="909050017">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050018.png" alt="Emote 909050018" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050018</p>
+                    <p class="emote-id">ID: 909050018</p>
+                </div>
+                <button class="send-button" data-emote-id="909050018">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050019.png" alt="Emote 909050019" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050019</p>
+                    <p class="emote-id">ID: 909050019</p>
+                </div>
+                <button class="send-button" data-emote-id="909050019">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050020.png" alt="Emote 909050020" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050020</p>
+                    <p class="emote-id">ID: 909050020</p>
+                </div>
+                <button class="send-button" data-emote-id="909050020">Send</button>
+            </div>
+
+                        <div class="emote-item">
+                <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909050021.png" alt="Emote 909050021" class="lazy-emote-image" loading="lazy" decoding="async">
+                <div class="emote-details">
+                    <p class="emote-name">Emote 909050021</p>
+                    <p class="emote-id">ID: 909050021</p>
+                </div>
+                <button class="send-button" data-emote-id="909050021">Send</button>
+            </div>
+
+        </div>
+
+        </div>
+
+        <script>
+
+        // ===== SCRIPT FOR MINIMIZE/MAXIMIZE DASHBOARD (DEFAULT MINIMIZE) =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggleHeader = document.getElementById('toggle-dashboard');
+            const dashboard = document.getElementById('monitoring-dashboard');
+            const toggleIcon = document.getElementById('toggle-icon');
+            
+            let isMinimized = localStorage.getItem('dashboardMinimized') !== 'false';
+
+            function updateDashboardState() {
+                if (isMinimized) {
+                    dashboard.classList.add('minimized');
+                    toggleIcon.classList.remove('fa-minus');
+                    toggleIcon.classList.add('fa-plus');
+                } else {
+                    dashboard.classList.remove('minimized');
+                    toggleIcon.classList.remove('fa-plus');
+                    toggleIcon.classList.add('fa-minus');
+                }
+                localStorage.setItem('dashboardMinimized', isMinimized);
+            }
+
+            updateDashboardState();
+
+            toggleHeader.addEventListener('click', function() {
+                isMinimized = !isMinimized;
+                updateDashboardState();
+            });
+        });
+
+        // ===== SCRIPT FOR SENDING EMOTES =====
+document.addEventListener('DOMContentLoaded', function() {
+    const emoteListContainer = document.querySelector('.emote-list');
+    const resultBox = document.getElementById('result-box');
+
+    if (!emoteListContainer) return;
+
+    emoteListContainer.addEventListener('click', function(event) {
+        if (event.target.classList.contains('send-button')) {
+            const sendButton = event.target;
+
+            const region = document.getElementById('server').value; // ✅ FIXED (was server)
+            const teamCode = document.getElementById('team-code').value.trim();
+            const emoteId = sendButton.getAttribute('data-emote-id');
+
+            const uidInputs = document.querySelectorAll('.uid-input');
+            const uids = [];
+            uidInputs.forEach(input => {
+                const uidValue = input.value.trim();
+                if (uidValue) uids.push(uidValue);
+            });
+
+            if (!region) {
+                resultBox.textContent = '⚠️ Please select a region/server.';
+                return;
+            }
+            if (!teamCode) {
+                resultBox.textContent = '⚠️ Please enter a team code.';
+                return;
+            }
+            if (uids.length === 0) {
+                resultBox.textContent = '⚠️ Please enter at least one UID.';
+                return;
+            }
+
+            resultBox.textContent = '⏳ Sending request...';
+            sendButton.disabled = true;
+            sendButton.textContent = 'Sending...';
+
+            const payload = {
+                region: region,            // ✅ FIXED name
+                team_code: teamCode,
+                emote_id: emoteId,
+                uids: uids
+            };
+
+            fetch('/send_emote', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            })
+            .then(response => response.json())
+            .then(data => {
+                resultBox.textContent = JSON.stringify(data, null, 2);
+            })
+            .catch(error => {
+                console.error('Fetch Error:', error);
+                resultBox.textContent = '❌ Error communicating with the server.';
+            })
+            .finally(() => {
+                sendButton.disabled = false;
+                sendButton.textContent = 'Send';
+            });
+        }
+    });
+});
+
+        // ===== SCRIPT FOR MONITORING DASHBOARD (Fetch logic) =====
+        function fetchMonitoringData() {
+            const lastUpdatedEl = document.getElementById('last-updated');
+            fetch('/monitoring')
+                .then(response => response.json())
+                .then(data => {
+                    // Data is in data.totals object
+                    const totals = data.totals || {};
+                    
+                    // Update RPM
+                    const rpmValue = document.getElementById('rpm-value');
+                    if (rpmValue) {
+                        rpmValue.textContent = totals.requests_per_minute || 0;
+                    }
+                    
+                    // Update unique users per minute
+                    const usersMinuteValue = document.getElementById('users-minute-value');
+                    if (usersMinuteValue) {
+                        usersMinuteValue.textContent = totals.unique_users_minute || 0;
+                    }
+                    
+                    // Update user count display in header
+                    const userCountDisplay = document.getElementById('user-count-display');
+                    if (userCountDisplay) {
+                        const uniqueUsers = totals.unique_users_minute || 0;
+                        userCountDisplay.textContent = `${uniqueUsers}/1000`;
+                        if (uniqueUsers > 1000) {
+                            userCountDisplay.classList.add('blink-red');
+                        } else {
+                            userCountDisplay.classList.remove('blink-red');
+                        }
+                    }
+                    
+                    // Update last updated timestamp
+                    if (lastUpdatedEl) {
+                        lastUpdatedEl.textContent = 'Last updated: ' + (data.timestamp || 'N/A');
+                        lastUpdatedEl.classList.remove('error'); 
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching monitoring data:', error);
+                    if (lastUpdatedEl) {
+                        lastUpdatedEl.textContent = 'Error loading data.';
+                        lastUpdatedEl.classList.add('error'); 
+                    }
+                });
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fetch immediately on page load
+            fetchMonitoringData();
+            // Then fetch every 50 seconds
+            setInterval(fetchMonitoringData, 50000); 
+        });
+
+        // ===== SCRIPT FOR LAZY LOADING EMOTE IMAGES ON SCROLL =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const lazyEmoteImages = document.querySelectorAll('.lazy-emote-image');
+            const delay = 500; // 0.5 seconds delay
+            
+            // Create Intersection Observer for scroll-based lazy loading
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        // Load image after 0.5 second delay when it comes into view
+                        setTimeout(() => {
+                            if (img.dataset.src) {
+                                img.src = img.dataset.src;
+                                img.removeAttribute('data-src');
+                            }
+                            observer.unobserve(img); // Stop observing once loaded
+                        }, delay);
+                    }
+                });
+            }, {
+                rootMargin: '50px' // Start loading 50px before image comes into view
+            });
+            
+            // Observe all lazy images
+            lazyEmoteImages.forEach(img => {
+                imageObserver.observe(img);
+            });
+        });
+    </script>
+</body>
+</html>l>l>
